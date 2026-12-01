@@ -39,7 +39,7 @@ help:
 	@echo "  lint            Type-check and svelte-check"
 	@echo "  format          Run prettier across the source tree"
 	@echo "  preview         Preview the production build"
-	@echo "  size-check      Fail if gzipped JS exceeds 60 KB"
+	@echo "  size-check      Fail if gzipped JS exceeds 64 KB"
 	@echo "  purity-check    Fail if any forbidden network call appears in src/"
 	@echo "  license-table   Regenerate src/license/scancode.ts from ScanCode LicenseDB [SOURCE=url-or-path]"
 	@echo "  marketplace-check Fail if action.yml or the README's version examples would break the listing"

@@ -50,7 +50,7 @@ These are the ones that bite:
 
 - **`$state.raw`, not `$state`, for loaded SBOM data.** Svelte 5 deep-proxies every object lazily on read; across the derived chain that freezes the browser on SBOMs with thousands of components. The `opennms-core` fixture (~29 MB, 2839 components) exists to catch this — it is a performance test disguised as a fixture.
 - **No network calls, ever.** `make purity-check` fails the build on `fetch`, `XMLHttpRequest`, `sendBeacon` or any analytics SDK in `src/`. The no-phone-home promise is the product, not a preference.
-- **Bundle budget: 60 KB gzipped JS**, enforced by `make size-check`. A new dependency usually is not worth it.
+- **Bundle budget: 64 KB gzipped JS**, enforced by `make size-check`. A new dependency usually is not worth it.
 - **Both CycloneDX and SPDX** are supported inputs despite the project's framing — check `parse/format-detect.ts` before assuming a shape.
 - **`action.yml` is a published Marketplace listing**, and its constraints are enforced only when a release is published — a bad `description` or `branding` blocks the listing hours after the commit that broke it. `make marketplace-check` moves that failure into the PR. It cannot check whether `name` is unique across the Marketplace; only GitHub knows that.
 - **The README is the listing body**, so its version examples must match `package.json` — `marketplace-check` fails the build otherwise, which means a release bump has to move them in the same PR. References inside a blockquote are exempt: those are migration notes about the past.

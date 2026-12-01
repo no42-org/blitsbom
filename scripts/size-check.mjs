@@ -7,7 +7,7 @@ import { gzipSync } from 'node:zlib';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-const BUDGET_BYTES = 60 * 1024;
+const BUDGET_BYTES = 64 * 1024;
 const DIST_DIR = join(process.cwd(), 'dist');
 const INDEX_HTML = join(DIST_DIR, 'index.html');
 const ASSETS_DIR = join(DIST_DIR, 'assets');

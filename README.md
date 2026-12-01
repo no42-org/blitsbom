@@ -256,7 +256,7 @@ make report SBOM=bom.json VERSION=2.4.1 OUT=report.html  # generate a CI report
 make sbom            # regenerate the release SBOM of this tree (needs Docker)
 make test        # vitest
 make verify      # lint + tests + network-purity check
-make size-check  # fail if gzipped JS exceeds 60 KB
+make size-check  # fail if gzipped JS exceeds 64 KB
 make smoke       # headless Chromium loading dist/index.html via file://
 make dist-zip    # build and zip dist/ as blitsbom-<version>.zip for self-hosters
 ```

@@ -22,7 +22,7 @@ make ci           # everything CI runs — do this before pushing
 Three constraints are enforced mechanically and will fail your build:
 
 - **No network calls.** `make purity-check` rejects `fetch`, `XMLHttpRequest`, `sendBeacon` and analytics SDKs anywhere in `src/`. Everything happens in the browser, offline, or it does not happen.
-- **60 KB gzipped JS budget**, enforced by `make size-check`. New dependencies are a hard sell.
+- **64 KB gzipped JS budget**, enforced by `make size-check`. New dependencies are a hard sell.
 - **Workflow hygiene.** `actionlint` and `zizmor` run on every PR; GitHub Actions must be pinned to a commit SHA with the full version in a trailing comment.
 
 Architecture notes and the non-obvious gotchas live in [AGENTS.md](./AGENTS.md) — worth a read even if you are not an AI.
