@@ -22,7 +22,7 @@
     "license-table": "node scripts/scancode-categories.mjs"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@tsconfig/svelte": "^5.0.9",
     "@types/node": "^26.6.6",
